@@ -1,0 +1,14 @@
+{
+  "name": "idea-catcher",
+  "version": "1.0.0",
+  "description": "CLI tool to catch fleeting ideas before they vanish",
+  "type": "module",
+  "bin": {
+    "idea": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "notes", "ideas", "productivity"],
+  "license": "MIT"
+}
